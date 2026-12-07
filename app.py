@@ -82,8 +82,8 @@ def index():
                 if random.random() < 0.3:
                     session["log"].append("💨 Dodge!")
                 else:
-                    player_hp -= 20
-                    session["log"].append("💔 You got hit! (-20 HP)")
+                    player_hp -= 10
+                    session["log"].append("💔 You got hit! (-10 HP)")
                 enemy_bullets.pop(i)
             elif enemy_bullets[i] < 0:
                 enemy_bullets.pop(i)
